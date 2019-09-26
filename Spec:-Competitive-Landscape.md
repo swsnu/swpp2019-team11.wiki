@@ -8,4 +8,4 @@ Survey Monkey
 
 KOSIS
 
-* KOSIS have a wide range of public survey, such as census and occupational surveys. In contrast, SurBing targets private survey. In other words, users can gather survey results about a narrow range of subjects, such as surveys for college students for assignments. Using Sulbing, if there are existing survey results on the same topic, users can get them without redoing the survey.
+* KOSIS has a wide range of public survey, such as census and occupational surveys. In contrast, SurBing targets private survey. In other words, users can gather survey results about a narrow range of subjects, such as surveys for college students for assignments. Using Sulbing, if there are existing survey results on the same topic, users can get them without redoing the survey.
