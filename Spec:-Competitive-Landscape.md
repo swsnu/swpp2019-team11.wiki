@@ -1,4 +1,4 @@
-# Competitive Landscape
+
 > Briefly identify the competitors in this market, and list the main ways in which your project is going to be different. (Must include in the first version)
 
 
