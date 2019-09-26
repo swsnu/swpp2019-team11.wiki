@@ -20,7 +20,7 @@ Then the user should see "Successfully Logged In!"
 * Precondition: The user has to be not registered yet.
 * Trigger: User clicks on the "Sign up" button at the main page
 * Scenario:
-  1. The page displays a form with two fields "E-mail", "Password" and "Password Confirmation". Below the form, there is "Sign up" button.
+  1. The page displays a form with three fields "E-mail", "Password" and "Password Confirmation". Below the form, there is "Sign up" button.
   2. The User fills out the three fields with his/her E-mail and preferred password.
 * Exceptions & Required Behaviors:
   1. The user does not fill out all fields to Sign up.
