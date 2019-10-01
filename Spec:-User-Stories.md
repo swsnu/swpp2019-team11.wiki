@@ -10,9 +10,9 @@
      * Pop up an alert "Please fill in the missing fields."
   2. The user fills inappropriate ID or Password
      * Pop up an alert "Incorrect ID or Password." and empty the filled text
-* Acceptance Test:
-Given the user has filled out appropriate login information.
-When the user clicks on the "Log in" Button
+* Acceptance Test: \
+Given the user has filled out appropriate login information. \
+When the user clicks on the "Log in" Button \
 Then the user should see "Successfully Logged In!"
 
 ## `Sign up`
@@ -29,9 +29,9 @@ Then the user should see "Successfully Logged In!"
      * Pop up an alert "There is duplicated E-mail or ID." and empty the filled text
   3. The user fills out the password Confirmation and password differently. 
      * Pop up an alert "Incorrect Password confirmation." and empty the filled text
-* Acceptance Test:
-Given the user has filled out appropriate Sign up information.
-When the user clicks on the "Sign in" Button
+* Acceptance Test: \
+Given the user has filled out appropriate Sign up information. \
+When the user clicks on the "Sign in" Button \
 Then the user should see "Successfully Registered!"
 
 ## `Go to Cart`
@@ -43,8 +43,8 @@ Then the user should see "Successfully Registered!"
   2. The User Clicks "My Cart" button. 
 * Exceptions & Required Behaviors:
   * no expected exceptions
-* Acceptance Test:
-When the user clicks on the "My Cart" button
+* Acceptance Test: \
+When the user clicks on the "My Cart" button \
 Then the user should see "Cart" page
 
 ## `Filter Searched Results`
@@ -58,10 +58,10 @@ Then the user should see "Cart" page
 * Exceptions & Required Behaviors:
   1. The start value is bigger than end value in certain criteria
     * Shows up a red message "Please check the range of the value" under corresponding criteria
-* Acceptance Test:
-Given that the user filled out some of (can be none/all of) the range value for filtering criteria
-When the user clicks on the "Apply" Button
-Then the user should see all the search results matching with the criteria
+* Acceptance Test: \
+Given that the user filled out some of (can be none/all of) the range value for filtering criteria \
+When the user clicks on the "Apply" Button \
+Then the user should see all the search results matching with the criteria \
 And should not see any search results not matching with the criteria
 
 ## `Perform Relationship Analysis among Surveys in Cart`
@@ -77,8 +77,8 @@ And should not see any search results not matching with the criteria
     * Show message "No Relevant Items Found" where relevant result used to appear
   2. User selected too many surveys
     * Shows up an alert message "Please select at most 10 items"
-* Acceptance Test:
-Given that the user selected 2~10 surveys in his cart
-When the user clicks on the "Analysis" button
-Then the user should see relevant survey item pairs at the left side of the page
+* Acceptance Test: \
+Given that the user selected 2~10 surveys in his cart \
+When the user clicks on the "Analysis" button \
+Then the user should see relevant survey item pairs at the left side of the page \
 And the results should be sorted in decreasing order of similarity
