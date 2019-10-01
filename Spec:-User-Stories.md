@@ -47,7 +47,7 @@ Then the user should see "Successfully Registered!"
 When the user clicks on the "My Cart" button \
 Then the user should see "Cart" page
 
-## 'Return to Home'
+## `Return to Home`
 * Actors: Site user that navigated other pages in the site
 * Precondition: The user has to be registered
 * Trigger: User is at the other page(ex: search for survey, cart, survey information tab, Home... )
