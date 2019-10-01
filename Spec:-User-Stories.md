@@ -33,3 +33,52 @@ Then the user should see "Successfully Logged In!"
 Given the user has filled out appropriate Sign up information.
 When the user clicks on the "Sign in" Button
 Then the user should see "Successfully Registered!"
+
+## `Go to Cart`
+* Actors: All site user
+* Precondition: The user has to be registered
+* Trigger: User clicks the Profile button at the right top
+* Scenario:
+  1. Below the button, "My Cart" and "Log Out" buttons appears.
+  2. The User Clicks "My Cart" button. 
+* Exceptions & Required Behaviors:
+  * no expected exceptions
+* Acceptance Test:
+When the user clicks on the "My Cart" button
+Then the user should see "Cart" page
+
+## `Filter Searched Results`
+* Actors: All site user
+* Precondition: The user has searched for survey
+* Trigger: User is at Search result page
+* Scenario:
+  1. At the left column of the page, there are two text forms for each filtering criteria (Response number, etc...)
+  2. User fills out the range value for each criteria (leave empty for unlimited)
+  3. User clicks the "Apply" button at the bottom
+* Exceptions & Required Behaviors:
+  1. The start value is bigger than end value in certain criteria
+    * Shows up a red message "Please check the range of the value" under corresponding criteria
+* Acceptance Test:
+Given that the user filled out some of (can be none/all of) the range value for filtering criteria
+When the user clicks on the "Apply" Button
+Then the user should see all the search results matching with the criteria
+And should not see any search results not matching with the criteria
+
+## `Perform Relationship Analysis among Surveys in Cart`
+* Actors: All site user
+* Precondition: The user has at least two surveys in his/her cart
+* Trigger: User is at Cart page
+* Scenario:
+  1. At the left side of each surveys in Cart, there is a check box corresponding to each survey
+  2. User checks from two to ten surveys in his/her Cart
+  3. User clicks on "Analysis" button
+* Exceptions & Required Behaviors:
+  1. There is no relevant results to show
+    * Show message "No Relevant Items Found" where relevant result used to appear
+  2. User selected too many surveys
+    * Shows up an alert message "Please select at most 10 items"
+* Acceptance Test:
+Given that the user selected 2~10 surveys in his cart
+When the user clicks on the "Analysis" button
+Then the user should see relevant survey item pairs at the left side of the page
+And the results should be sorted in decreasing order of similarity
