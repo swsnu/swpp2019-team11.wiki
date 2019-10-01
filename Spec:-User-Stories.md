@@ -47,6 +47,19 @@ Then the user should see "Successfully Registered!"
 When the user clicks on the "My Cart" button \
 Then the user should see "Cart" page
 
+## 'Return to Home'
+* Actors: Site user that navigated other pages in the site
+* Precondition: The user has to be registered
+* Trigger: User is at the other page(ex: search for survey, cart, survey information tab, Home... )
+* Scenario:
+  1. On one side of pages, there is button for going home. 
+  2. The User clicks the button.
+* Exceptions & Required Behaviors:
+ The operations that were going on stop and the page moves to Home.
+* Acceptance Test: 
+ Given the user is at page excluding login page.\
+ When the user clicks on the Button to home, then the user should see page ‘Home’.
+
 ## `Filter Searched Results`
 * Actors: All site user
 * Precondition: The user has searched for survey
