@@ -122,6 +122,20 @@ And should not see any search results not matching with the criteria
 When the user clicks on the survey block \
 then the user should see information tab consisting of details and items
 
+## `Add Survey to Cart`
+* Actors: site users who wants to add surveys to cart
+* Precondition: user has to be at searched survey list page
+* Trigger: user clicks add to cart button
+* Scenario:
+1. User wants to add survey into his/her own cart.
+2. User clicks the button on the right side of the survey block.
+* Exceptions & Required Behaviors:
+1. The item is added to cart with an alert message which informs that the item is successfully added.
+2. If the survey is already in the cart, the alert message pops up to inform that.
+3. User can move to his own cart by clicking the button on the right top corner of the website.
+* Acceptance Test: \
+On search result page, we can click on many survey’s add-to-cart button and finally go to the personal cart page and check if surveys are successfully added. 
+
 ## `Delete Surveys from Cart`
 * Actors: Site users who wants to delete surveys
 * Precondition: The user has to be at “Cart” page
@@ -156,6 +170,18 @@ Given that the user selected 2~10 surveys in his cart \
 When the user clicks on the "Analysis" button \
 Then the user should see relevant survey item pairs at the left side of the page \
 And the results should be sorted in decreasing order of similarity
+
+## `Download Survey Result from Information Tab`
+* Actors: site users who wants to download a single survey result
+* Precondition: user has to be at some survey’s detail page
+* Trigger: user clicks download button
+* Scenario:
+1.  User wants to download a single survey result.
+2. User clicks on the download button
+* Exceptions & Required Behaviors:
+1. The survey’s download starts with no alert.
+* Acceptance Test: \
+On survey detail page, we can click on the survey download button and check if the download starts.
 
 ## `Download all Selected Surveys from Cart`
 * Actors: Site users who went in the 'CART' page
