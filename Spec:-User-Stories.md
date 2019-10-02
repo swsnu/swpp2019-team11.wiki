@@ -75,7 +75,7 @@ Then the user should see "Successfully Registered!"
  Given the user is at page excluding login page \
  When the user clicks on the Button to home, then the user should see page ‘Home’
 
-## 'Upload Survey Results'
+## `Upload Survey Results`
 * Actors: Site users who have registered
 * Precondition: The user has to be registered, and has to be at home page.
 * Trigger: User clicks on survey upload button
@@ -83,15 +83,13 @@ Then the user should see "Successfully Registered!"
   1. At home or search page, there is a survey upload button.
   2. The user clicks the button and moves to the upload page.
   3. User continues few steps in order to upload the survey.
-*Exceptions & Required Behaviors:
+* Exceptions & Required Behaviors:
   1. If the user clicks on the upload button on the main page, user moves onto the upload page. 
   2. Firstly the user uploads .cvs file and website automatically analyze the file.
   3. Secondly the user must check the items of the survey which does not include personal informations. The website colors the item in red if the item’s question contains some keywords like ‘phone number’ or ‘name’ or ‘address’ etc.
-
   4. Finally user must click on the checkbox which warns the user if the checked survey items don’t include personal information.
-
   5. The survey is uploaded and user moves to the main page.
-* Acceptance Test: 
+* Acceptance Test: \
 Push the survey upload button and check if the page redirects into upload page. Then upload the .cvs file and check if the items are listed on the page well in a few second. Check if the items containing personal information are colored in red. After clicking on all personal information free items, look if the submit button doesn’t works while the final checkbox(the checkbox explained on ‘required behaviors iv’ .) is not checked. Finally check if the page moves onto main page and my survey is successfully uploaded.  
 
 ## `Filter Searched Results`
