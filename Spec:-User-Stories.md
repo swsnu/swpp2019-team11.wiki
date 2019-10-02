@@ -34,6 +34,21 @@ Given the user has filled out appropriate Sign up information. \
 When the user clicks on the "Sign in" Button \
 Then the user should see "Successfully Registered!"
 
+## `Log out`
+* Actors: Site users logged in
+* Precondition: The user has to be logged in
+* Trigger: User clicks the log out button on the my ID
+* Scenario:
+  1. Pop up the message “Do you really want to log out?”.
+  2. The user clicks yes, then be logged out.
+* Exceptions & Required Behaviors:
+  If the user is doing some work when clicking the button, that work will be quitted.
+* Acceptance Test:
+  When the user clicks on the “log out” button
+  then the user should see pop up message.
+  Click yes, then the user will be logged out.
+
+
 ## `Go to Cart`
 * Actors: All site user
 * Precondition: The user has to be registered
@@ -44,8 +59,8 @@ Then the user should see "Successfully Registered!"
 * Exceptions & Required Behaviors:
   * no expected exceptions
 * Acceptance Test: \
-When the user clicks on the "My Cart" button \
-Then the user should see "Cart" page
+  When the user clicks on the "My Cart" button \
+  Then the user should see "Cart" page
 
 ## `Return to Home`
 * Actors: Site user that navigated other pages in the site
