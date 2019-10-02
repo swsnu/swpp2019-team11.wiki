@@ -116,9 +116,9 @@ then the user should see information tab consisting of details and items
   4. Pop up the message “Done!”
 * Exceptions & Required Behaviors:
   1. If user doesn’t select any checkboxes and clicks the delete button, then pop up “Please select surveys which you want to delete”
-* Acceptance Test: \ 
-When the user clicks on delete button \
-then the user should see surveys deleted
+* Acceptance Test: \
+  When the user clicks on delete button \
+  then the user should see surveys deleted
 
 
 ## `Perform Relationship Analysis among Surveys in Cart`
