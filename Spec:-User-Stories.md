@@ -139,3 +139,20 @@ Given that the user selected 2~10 surveys in his cart \
 When the user clicks on the "Analysis" button \
 Then the user should see relevant survey item pairs at the left side of the page \
 And the results should be sorted in decreasing order of similarity
+
+## `Download all Selected Surveys from Cart`
+* Actors: Site users who went in the 'CART' page
+* Precondition: At the user’s own Cart, there has to be item to download. 
+* Trigger: User clicks the download button.
+* Scenario: User clicks the checkboxes of item to download.
+ ( If you want to download all items in your cart, you can click “select all’ button instead of clicking all checkboxes of items. )
+The user clicks ‘Download’ buttons at the right-side corner of page.
+* Exceptions & Required Behaviors:
+ 1. Surveys that user put in the Cart are shown at the page. There is also checkbox that user can click. 
+ 2. If the user clicks the checkbox, \
+the box is checked and the survey is added to the lists that will be download. 
+ 3. Then the csv file of the survey result is downloaded \
+after user clickes ‘download’ button. 
+* Acceptance Test: 
+When user put some surveys to his/her Cart and go in, the surveys that user put has to be in cart.
+If user checks survey to download and clicks ‘download’, the result file of survey has to be downloaded.
