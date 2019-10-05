@@ -8,11 +8,11 @@ Survey results are required in broad fields from marketing to academic researche
 
 
 # Competitive Landscape
-## Survey Monkey
+`Survey Monkey`
 
 * Survey monkey is a site where users can create survey sheets conveniently because this site has many types of items and users can modify design according to their preference. On the other hand, SurBing can collect existing survey results and provide them to those who want to conduct the same survey. Our site is specialized in the function of searching system and selecting and displaying survey items which has similar contents.
 
-## KOSIS
+`KOSIS`
 
 * KOSIS has a wide range of public survey, such as census and occupational surveys. In contrast, SurBing targets private survey. In other words, users can gather survey results about a narrow range of subjects, such as surveys for college students for assignments. Using Surbing, if there are existing survey results on the same topic, users can get them without redoing the survey.
 
