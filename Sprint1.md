@@ -219,3 +219,6 @@ after user clickes ‘download’ button.
 * Acceptance Test: 
 When user put some surveys to his/her Cart and go in, the surveys that user put has to be in cart.
 If user checks survey to download and clicks ‘download’, the result file of survey has to be downloaded.
+# User Interface Requirements
+
+![Image](https://postfiles.pstatic.net/MjAxOTA5MzBfMTYy/MDAxNTY5ODU1MTI5Mjc2.Mg_XXXffDFUmOKviZrHudC8pS_YT5NirSeJolPxbIpkg.XCXMwo4tt1N6pVFesa8lTjGGoNgDoy6skzF43qWqJiAg.JPEG.stella990310/%EC%9D%B4%EB%A6%84_%EC%97%86%EB%8A%94_%EB%85%B8%ED%8A%B8%EB%B6%81_(1)-8.jpg?type=w773)
