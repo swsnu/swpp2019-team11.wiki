@@ -1,14 +1,16 @@
-# Project Abstract
+# SurbBing(Team11) - Sprint1
 
-# Document Revision History
+## Project Abstract
+
+## Document Revision History
 `Rev. 1.0 2019-XX-XX - initial version`
 
-# Customer
+## Customer
 Survey results are required in broad fields from marketing to academic researches in order to analyze the public and society. So anyone who wants to obtain the survey results easily would be our main customer. They would search for a website which provides survey results done by private or public organizations and that would be our website.
 
 
-# Competitive Landscape
-## `Survey Monkey`
+## Competitive Landscape
+### `Survey Monkey`
 
 * Survey monkey is a site where users can create survey sheets conveniently because this site has many types of items and users can modify design according to their preference. On the other hand, SurBing can collect existing survey results and provide them to those who want to conduct the same survey. Our site is specialized in the function of searching system and selecting and displaying survey items which has similar contents.
 
