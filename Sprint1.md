@@ -14,13 +14,13 @@ Survey results are required in broad fields from marketing to academic researche
 
 * Survey monkey is a site where users can create survey sheets conveniently because this site has many types of items and users can modify design according to their preference. On the other hand, SurBing can collect existing survey results and provide them to those who want to conduct the same survey. Our site is specialized in the function of searching system and selecting and displaying survey items which has similar contents.
 
-## `KOSIS`
+### `KOSIS`
 
 * KOSIS has a wide range of public survey, such as census and occupational surveys. In contrast, SurBing targets private survey. In other words, users can gather survey results about a narrow range of subjects, such as surveys for college students for assignments. Using Surbing, if there are existing survey results on the same topic, users can get them without redoing the survey.
 
-# User Stories
+## User Stories
 
-## `Log In`
+### `Log In`
 * Actors: All site user
 * Precondition: The user has to be registered
 * Trigger: User is at the login/signup page
@@ -37,7 +37,7 @@ Given the user has filled out appropriate login information \
 When the user clicks on the "Log in" Button \
 Then the user should see "Successfully Logged In!"
 
-## `Sign up`
+### `Sign up`
 * Actors: All site user
 * Precondition: The user has to be not registered yet
 * Trigger: User is at the login/signup page
@@ -56,7 +56,7 @@ Given the user has filled out appropriate Sign up information. \
 When the user clicks on the "Sign in" Button \
 Then the user should see "Successfully Registered!"
 
-## `Log out`
+### `Log out`
 * Actors: Site users logged in
 * Precondition: The user has to be logged in
 * Trigger: User clicks the log out button on the my ID
@@ -71,7 +71,7 @@ Then the user should see "Successfully Registered!"
   Click yes, then the user will be logged out
 
 
-## `Go to Cart`
+### `Go to Cart`
 * Actors: All site user
 * Precondition: The user has to be registered
 * Trigger: User clicks the Profile button at the right top
@@ -84,7 +84,7 @@ Then the user should see "Successfully Registered!"
   When the user clicks on the "My Cart" button \
   Then the user should see "Cart" page
 
-## `Return to Home`
+### `Return to Home`
 * Actors: Site user that navigated other pages in the site
 * Precondition: The user has to be registered
 * Trigger: User is at the other page(ex: search for survey, cart, survey information tab, Home... )
@@ -97,7 +97,7 @@ Then the user should see "Successfully Registered!"
  Given the user is at page excluding login page \
  When the user clicks on the Button to home, then the user should see page ‘Home’
 
-## `Upload Survey Results`
+### `Upload Survey Results`
 * Actors: Site users who have registered
 * Precondition: The user has to be registered, and has to be at home page.
 * Trigger: User clicks on survey upload button
@@ -114,7 +114,7 @@ Then the user should see "Successfully Registered!"
 * Acceptance Test: \
 Push the survey upload button and check if the page redirects into upload page. Then upload the .cvs file and check if the items are listed on the page well in a few second. Check if the items containing personal information are colored in red. After clicking on all personal information free items, look if the submit button doesn’t works while the final checkbox(the checkbox explained on ‘required behaviors iv’ .) is not checked. Finally check if the page moves onto main page and my survey is successfully uploaded.  
 
-## `Filter Searched Results`
+### `Filter Searched Results`
 * Actors: All site user
 * Precondition: The user has searched for survey
 * Trigger: User is at Search result page
@@ -131,7 +131,7 @@ When the user clicks on the "Apply" Button \
 Then the user should see all the search results matching with the criteria \
 And should not see any search results not matching with the criteria
 
-## `See Survey Information Tab`
+### `See Survey Information Tab`
 * Actors: Site users who wants to see survey details and items
 * Precondition: The user has to be at searched survey list page
 * Trigger: User clicks the survey block
@@ -144,7 +144,7 @@ And should not see any search results not matching with the criteria
 When the user clicks on the survey block \
 then the user should see information tab consisting of details and items
 
-## `Add Survey to Cart`
+### `Add Survey to Cart`
 * Actors: site users who wants to add surveys to cart
 * Precondition: user has to be at searched survey list page
 * Trigger: user clicks add to cart button
@@ -158,7 +158,7 @@ then the user should see information tab consisting of details and items
 * Acceptance Test: \
 On search result page, we can click on many survey’s add-to-cart button and finally go to the personal cart page and check if surveys are successfully added. 
 
-## `Delete Surveys from Cart`
+### `Delete Surveys from Cart`
 * Actors: Site users who wants to delete surveys
 * Precondition: The user has to be at “Cart” page
 * Trigger: User checks one or more boxes, then clicks delete button
@@ -174,7 +174,7 @@ On search result page, we can click on many survey’s add-to-cart button and fi
   then the user should see surveys deleted
 
 
-## `Perform Relationship Analysis among Surveys in Cart`
+### `Perform Relationship Analysis among Surveys in Cart`
 * Actors: All site user
 * Precondition: The user has at least two surveys in his/her cart
 * Trigger: User is at Cart page
@@ -193,7 +193,7 @@ When the user clicks on the "Analysis" button \
 Then the user should see relevant survey item pairs at the left side of the page \
 And the results should be sorted in decreasing order of similarity
 
-## `Download Survey Result from Information Tab`
+### `Download Survey Result from Information Tab`
 * Actors: site users who wants to download a single survey result
 * Precondition: user has to be at some survey’s detail page
 * Trigger: user clicks download button
@@ -205,7 +205,7 @@ And the results should be sorted in decreasing order of similarity
 * Acceptance Test: \
 On survey detail page, we can click on the survey download button and check if the download starts.
 
-## `Download all Selected Surveys from Cart`
+### `Download all Selected Surveys from Cart`
 * Actors: Site users who went in the 'CART' page
 * Precondition: At the user’s own Cart, there has to be item to download. 
 * Trigger: User clicks the download button.
@@ -221,6 +221,6 @@ after user clickes ‘download’ button.
 * Acceptance Test: 
 When user put some surveys to his/her Cart and go in, the surveys that user put has to be in cart.
 If user checks survey to download and clicks ‘download’, the result file of survey has to be downloaded.
-# User Interface Requirements
+## User Interface Requirements
 
 ![Image](https://postfiles.pstatic.net/MjAxOTA5MzBfMTYy/MDAxNTY5ODU1MTI5Mjc2.Mg_XXXffDFUmOKviZrHudC8pS_YT5NirSeJolPxbIpkg.XCXMwo4tt1N6pVFesa8lTjGGoNgDoy6skzF43qWqJiAg.JPEG.stella990310/%EC%9D%B4%EB%A6%84_%EC%97%86%EB%8A%94_%EB%85%B8%ED%8A%B8%EB%B6%81_(1)-8.jpg?type=w773)
