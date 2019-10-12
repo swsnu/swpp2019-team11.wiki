@@ -1,1 +1,0 @@
-`Rev. 1.0 2019-XX-XX - initial version`
