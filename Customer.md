@@ -1,1 +1,0 @@
-Survey results are required in broad fields from marketing to academic researches in order to analyze the public and society. So anyone who wants to obtain the survey results easily would be our main customer. They would search for a website which provides survey results done by private or public organizations and that would be our website.
