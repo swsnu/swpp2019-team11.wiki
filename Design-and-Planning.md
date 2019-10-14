@@ -5,9 +5,6 @@
 Basic architecture of this service is Flux.
 
 // Flux diagram
-![image](https://imgur.com/EBU9zxD)
-![image](https://imgur.com/K5LNyxW)
-![image](https://imgur.com/Yukqcwb)
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTRfMjU2/MDAxNTcxMDM3NjQ1MjQ0.lqQAL69xlqnX7clxFhlPsdjMK6hzat851HGJFR9Q-lgg.n3gfRAZpGQIZhJf2JJ3XsUZMIoiJD1FwOKRlmjKMYssg.JPEG.stella990310/1111.jpeg?type=w773)
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTRfMTE3/MDAxNTcxMDM3NjQ1NTIx.KFnsa4jU9z2_jjkXmomxXwqzZDUugi5d74mTEk_9bWkg.dCdqVPmjhXz3fv1jQOWnpJ89PhRCJcQn57xQX_mqs4gg.JPEG.stella990310/2222.jpeg?type=w773)
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTRfMTk1/MDAxNTcxMDM3NjQ1MzIx.Ysl1LbmpZkNTobhF0CkMtBY0XoWDutENKLC1MpL6hqkg.-xpz1O5UByZ7F9CClva9qbg718v_fOyVwCtFQGHRFOsg.JPEG.stella990310/3333.jpeg?type=w773)
