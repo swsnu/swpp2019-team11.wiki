@@ -171,19 +171,19 @@ item : model for each item contained in the survey
 response : Model for each response in the item
 - response_id [int] : A unique id which binds to the each responders in the survey. It is needed to group the 
 - responses from the same responders, while anonymizing the responders.
-- content [string, length unlimited] : The response content. \
+- content [string, length unlimited] : The response content. 
  
 cart : Model for cart for each user
-- Currently, this model has no entities rather than the primary key. \
+- Currently, this model has no entities rather than the primary key. 
  
 cartEntry : Model for each cart entry
-- survey_id [int] : The foreign key which maps to the corresponding survey. \
+- survey_id [int] : The foreign key which maps to the corresponding survey. 
  
 Intermediate table : As mentioned above, intermediate table maps one model’s primary key to another model’s primary key. We need four intermediate tables as follows.
 - user_survey
 - survey_item
 - cart_cartEntry
-- item_response \
+- item_response
 
 
 Functions 
@@ -224,5 +224,25 @@ Main coding works are placed in sprint 4. after this sprint, the user should be 
 For sprint 3 and 4, we have to be implicitly preparing for the ML feature. We’re planning to do the actual implementation mainly in sprint 5. After sprint 5, we should get the complete service, supporting all the specs listed in the Specification document.
 
 ## Work devision
+![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMTYx/MDAxNTcxNDYzNzQ0MDU2.H6lcd7M-MBgJOt1KX36XiiGvZpH7sRLfsvYHfiojhycg.s_NCgnsVXRhU7Vw-UjkcxSRQU6MDmVWKpGfMCoNbljYg.PNG.stella990310/스크린샷_2019-10-19_오후_2.38.29.png?type=w773)
 
 ## Testing Plan
+Test every components and modules -> Test that rendering is done as intended -> Test when changing reducer or actions, update is done as intended -> Test that components interact correctly -> Final test from the user’s point of view
+ 
+- Unit testing
+Test every components and modules. For each sprint, test the components implemented. Coverage is at least 85%.
+Framework:
+React & Redux : jest, enzyme
+Django : Python test
+ 
+- E2E testing(functional testing)
+Test the whole system is working properly. From the user’s point of view, checking what is directly exposed to the user. In final sprint, we will do this.
+Framework
+React : Cypress
+Django : Python test
+ 
+- Integration testing
+When an event is fired, test that desired change occurs in the UI. All required properties of a particular component are properly passed to the descendant component. In sprint 4, we will do this. 
+Framework
+React & Redux : jest, enzyme
+Django : Python test
