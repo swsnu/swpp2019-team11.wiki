@@ -223,6 +223,23 @@ We can train this model with the dataset provided by Kaggle’s contest. The max
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTRfMjMx/MDAxNTcxMDM3MDcwOTgw.lSPs9Jzcpdmo0vdLGlTME7WLXAtW-Xg8p5Yy0hA9glYg.zweQ9N2dMKJIS7cUEPEaqPPQ38Ppyr1gkSrRUDQDqwAg.JPEG.stella990310/191014.jpg?type=w773)
 
 ## Implementation Plan
+| column | column | column |
+|:------:|:------:|:------:|
+|(perfect functionality)
+- signup / login
+- main page
+- search result page\
+(only frontend apperance)
+- survey upload page
+- survey detail page
+- cart page\
+prepare for ML feature|
+survey upload page\
+survey detail page\
+downloading survey\
+prepare for ML feature|
+relevant survey analysis (ML)|
+
 
 
 ## Testing Plan
