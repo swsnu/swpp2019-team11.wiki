@@ -105,6 +105,34 @@ Functions:
 - downloadHandler: At SurveyDetail Page, it downloads the csv file of the survey. 
 
 
+Subcomponents: 
+- ProfileButton: This dropdwon button, also subcomponent is in Pages except for Login and Sign up. It has two buttons- My Cart and Log out. 
+- MLResult: It shows the result of ml analysis- Title of the Item and number from analysis. 
+- ItemResponse: It is subcomonent of SurveyItem of SurveyDetail page. It is table that shows Item question and its responses. 
+- SurveyItem: It is subcomponent of SurveyDetail page. There is dropdown and ItemResponse subcomponent, which contains Item question and responses.
+- UploadFile: It is one of subcomponents used in Upload page. It is shown initially after Upload page is loaded. Also it is module for uploading file.
+- Edititem: It is one of subcomponents used in Upload page. It is shown after user clicks the upload button. There is itemCheckBox which user can select by clicking whether to upload correspond item or not.
+- Submit: It is one of subcomponents used in Upload page. There is text of warning for user who uploads survey and checkbox to admit the warning and submit button. 
+- SurveyBlock: It is widely used subcomponent which is in SearchSurvey and CartSurvey subcomponent. There is title and chart expression of the survey and button that moves to SurveyDetail page if user clicks. 
+- SearchSurvey: At SurveyResult page, search results are shown in turn through this subcomponent. In this component, there is SurveyBlock subcomponent and moveCart button. 
+- CartSurvey: At Cart page, cart items are shown through this subcomponent. In this component, there is SurveyBlock subcomponent and surveybox and checkbox. 
+- SearchBar: It is subcomponent used in searching. There is space for input keyword and search button to get search result. 
+- Filter: It is used in SearchResult page. There is button to get filtered result and checkbox for filter respondents’ age, and space for input other keyword.
+
+Subcomponents- Functions:
+- moveCartHandler: At SearchSurvey subcomponent, if user clicks the moveCart button, relevent survey is added to user’s cart list.
+- surveyDetailHandler: At SurveyBlock subcomponent, if user clicks the toSurveyDetail button,  the page automatically moves to the SurveyDetail page. 
+- submitHandler: At EditItem subcomponent, if user clicks the submit button, it goes to next step of uploading. 
+- mycartHandler: At ProfileButton subcomponent,the page moves to user’s cart.
+- logoutHandler: At ProfileButton subcomponent, user log out. 
+- searchHandler: At SearchBar subcomponent, if user clicks search button, it redirects to SearchResult page and searched result is shown.
+- clickListener: At Filter subcomponent, if user clicks filter button, filtered results are uploaded in page. 
+- uploadHandler: At UploadFile subcomponent, if user clicks upload button, the file is uploaded and user goes to next step of uploading. 
+- submitHandler: At Submit subcomponent, if user clicks the submit button, informations and items of the survey are uploaded. 
+
+
+
+
 // Flux diagram
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTRfMjU2/MDAxNTcxMDM3NjQ1MjQ0.lqQAL69xlqnX7clxFhlPsdjMK6hzat851HGJFR9Q-lgg.n3gfRAZpGQIZhJf2JJ3XsUZMIoiJD1FwOKRlmjKMYssg.JPEG.stella990310/1111.jpeg?type=w773)
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTRfMTE3/MDAxNTcxMDM3NjQ1NTIx.KFnsa4jU9z2_jjkXmomxXwqzZDUugi5d74mTEk_9bWkg.dCdqVPmjhXz3fv1jQOWnpJ89PhRCJcQn57xQX_mqs4gg.JPEG.stella990310/2222.jpeg?type=w773)
