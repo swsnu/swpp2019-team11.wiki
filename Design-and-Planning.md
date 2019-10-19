@@ -146,52 +146,52 @@ Frontend and Backend communicate through HTTP protocol, using the RESTful API. T
 
 ### Backend
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMTE3/MDAxNTcxNDYxNDYyNDUx.gsRFq_oPqndOpr0k3N5lX0DUnIU89Zr-O_mPkNlx0aUg.NQNyy2aSBN2cN1LF9ERw3NPgNStZyJuH3h09zTtuoMEg.PNG.stella990310/스크린샷_2019-10-19_오후_2.03.50.png?type=w773)
-As we mentioned above, every model has an id entity as its primary key.\
+As we mentioned above, every model has an id entity as its primary key. \
 
 user : model for each user
 - email [string, len <= 40] : The email address for the user
 - username [string, len <= 20] : The username for the user
 - password [string, len = constant] : The hashed password for the user 
-- cart_id [int] : Foreign key which maps to corresponding cart for the user\
+- cart_id [int] : Foreign key which maps to corresponding cart for the user \
  
 survey : model for each uploaded survey
 - author_id [int] : Foreign key which maps to the author of the survey [int]
 - date [date object] : The date when the survey was published
 - title [string, len <= 50] : The title of the survey 
 - content [string, length unlimited] : The explanation for the survey
-- response_count : The total number of people who responded to the survey\
+- response_count : The total number of people who responded to the survey \
  
 item : model for each item contained in the survey
 - title : The title of the survey
 - most_three_response[3] [array of [string, length unlimited], len = 3] : (Up to) Three responses which have the 
 - most number of people who has that response. Sorted by response number, many to few.
 - most_three_count[3] [array of int, len = 3] : Response number for each most_three_response[] element.
-- response_count : The total number of people who responded to the item (may be different from the survey’s response_count)\
+- response_count : The total number of people who responded to the item (may be different from the survey’s response_count) \
  
 response : Model for each response in the item
 - response_id [int] : A unique id which binds to the each responders in the survey. It is needed to group the 
 - responses from the same responders, while anonymizing the responders.
-- content [string, length unlimited] : The response content.\
+- content [string, length unlimited] : The response content. \
  
 cart : Model for cart for each user
-- Currently, this model has no entities rather than the primary key.\
+- Currently, this model has no entities rather than the primary key. \
  
 cartEntry : Model for each cart entry
-- survey_id [int] : The foreign key which maps to the corresponding survey.\
+- survey_id [int] : The foreign key which maps to the corresponding survey. \
  
 Intermediate table : As mentioned above, intermediate table maps one model’s primary key to another model’s primary key. We need four intermediate tables as follows.
 - user_survey
 - survey_item
 - cart_cartEntry
-- item_response\
+- item_response \
 
 
-Functions\
-We divided the backend functions into three categories : user, survey, cart.\
+Functions \
+We divided the backend functions into three categories : user, survey, cart. \
 User functions
 - add_new_user : Handles signing in new user.
 - log_in : Handles user log in.
-- log_out : Handles user log out.\
+- log_out : Handles user log out. \
  
 Survey functions
 - add_new_survey : Add new survey datas to the database when a new survey is published.
@@ -209,7 +209,7 @@ Cart functions
 this function is discussed in more details in below section (ML Feature).
 
 ### ML Feature
-We are planning to use the pre-trained model named SiameseLSTM. This model was introduced at contest in Kaggle, which was about deciding if the two given sentences means the same. To explain briefly about this model, first, we tokenize and apply word embedding to sentence. Then, we decide the distance of two sentence vectors which represents the context-based meaning of the sentence. Finally, we apply the distance to e^-x function. So, the returned value stays between 0 and 1 and upon exponential curve.\
+We are planning to use the pre-trained model named SiameseLSTM. This model was introduced at contest in Kaggle, which was about deciding if the two given sentences means the same. To explain briefly about this model, first, we tokenize and apply word embedding to sentence. Then, we decide the distance of two sentence vectors which represents the context-based meaning of the sentence. Finally, we apply the distance to e^-x function. So, the returned value stays between 0 and 1 and upon exponential curve. \
 We can train this model with the dataset provided by Kaggle’s contest. The maximum accuracy turns out to be approximately 0.82, so selecting the boundary to decide the similarity would be important in our service. As we tested several times, the model had an increased judgement based on the boundary of 0.11. We would set the specific figure later.
 
 
@@ -218,22 +218,6 @@ We can train this model with the dataset provided by Kaggle’s contest. The max
 
 
 ## Implementation Plan
-| column | column | column |
-|:------:|:------:|:------:|
-|(perfect functionality)
-- signup / login
-- main page
-- search result page\
-(only frontend apperance)
-- survey upload page
-- survey detail page
-- cart page\
-prepare for ML feature|
-survey upload page\
-survey detail page\
-downloading survey\
-prepare for ML feature|
-relevant survey analysis (ML)|
 
 
 
