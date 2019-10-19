@@ -2,7 +2,7 @@
 
 ## System Architecture
 
-##Overview
+## Overview
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMTk2/MDAxNTcxNDU5ODM3MDgz.l3FQvbZZLNtUZr_oEUbGjNPQRAWBjYP6SiNmiXLapE8g.cct7djVVvyCcyQ98FQ_5sWpSfYhAoCA7Rcl3480d7tsg.PNG.stella990310/스크린샷_2019-10-19_오후_1.36.03.png?type=w773)
 The overall architecture is based on MVC(Model-View-Controller) pattern.
 React & Redux app has a role of View part.
