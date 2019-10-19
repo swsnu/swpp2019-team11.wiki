@@ -57,6 +57,12 @@ Detailed explanations (with the backend core functions) are provided in later se
 - can select items what user wants to share
 - post a warning message about personal information
 
+## Controller
+![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMTMz/MDAxNTcxNDYwNDM1Nzkx.rQCSTgs2yG6oLuKz_c_4zqZcioXoDb7I4EFC5cfcBSsg.lgZCGv78DGq5ir0A0Bhwttw15j1zf0MOVcouJnBfk_4g.PNG.stella990310/스크린샷_2019-10-19_오후_1.46.28.png?type=w773)
+This is controller design. The controller executes the request(above the arrow) from the view part and passes the result to the model part.
+
+## Design Details
+### Frontend
 
 // Flux diagram
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTRfMjU2/MDAxNTcxMDM3NjQ1MjQ0.lqQAL69xlqnX7clxFhlPsdjMK6hzat851HGJFR9Q-lgg.n3gfRAZpGQIZhJf2JJ3XsUZMIoiJD1FwOKRlmjKMYssg.JPEG.stella990310/1111.jpeg?type=w773)
