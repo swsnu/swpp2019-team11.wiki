@@ -63,6 +63,24 @@ This is controller design. The controller executes the request(above the arrow) 
 
 ## Design Details
 ### Frontend
+![image]()
+underlined text : subcomponent
+
+* Component
+- SignUpPage : Page for signing up to our service. Input boxes for username, email, password, password confirmation and submit button exists within the page. It can be linked to LoginPage.
+ 
+- LoginPage: Page for logging in to our service. Input boxes for email and password and submit button exists. It can be linked to SignupPage.
+ 
+- MainPage: Main page of our website. It has a search Bar, search button, and a button linked to the upload page.
+ 
+- UploadPage: Page for uploading new survey results. First, UploadFile component is rendered. And if user uploads the .csv file, EditItem component is rendered right under. If the user checks all the items which does not include any personal information and pushes the submit button, Submit component is lastly rendered.
+ 
+- SearchResult: Page for showing searched results. Search Bar component and Filter component are needed. Search Bar is same component as used in Main Page. Each SearchSurvey components from search results show survey title and piechart through SurveyBlock component. Filter component is rendered to the left side and provides users the additional keyword searching and age filtering.
+ 
+- CartPage: Page for user’s own cart. Buttons and surveys are rendered. There is subcomponent named CartSurvey. In CartSurvey, information of the survey is rendered and users can check the checkbox to analyze, delete or download. If the mlAnalysis button is clicked, server analyzes the result and react will render the results on the left part of the page. 
+ 
+- SurveyDetail: Page for showing survey response. There are subcomponent named SurveyItem that includes information about survey item’s title and response, and subcomponent named surveyRelated that shows related survey. 
+ 
 
 // Flux diagram
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTRfMjU2/MDAxNTcxMDM3NjQ1MjQ0.lqQAL69xlqnX7clxFhlPsdjMK6hzat851HGJFR9Q-lgg.n3gfRAZpGQIZhJf2JJ3XsUZMIoiJD1FwOKRlmjKMYssg.JPEG.stella990310/1111.jpeg?type=w773)
