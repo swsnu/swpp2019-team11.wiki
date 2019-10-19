@@ -1,6 +1,7 @@
-# surBing(team11) - Design and Planning Document
-## Document Revision History
-Rev. 1.0 YYYY-MM-DD - initial version
+# surBing(team11) - Design and Planning(Sprint2)
+`Rev. 1.0 2019-10-19 - initial version`
+## Member
+장민석, 조민정, 김동현, 고지형
 
 ## System Architecture
 
