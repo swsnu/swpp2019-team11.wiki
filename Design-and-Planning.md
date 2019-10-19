@@ -66,7 +66,7 @@ This is controller design. The controller executes the request(above the arrow) 
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMTk4/MDAxNTcxNDYwOTEyMTQ3.Phkxcyl_bMh2riDd-eLXW_CCn3PxqWxDqq1mvSEO1sog.HN4C2Qefhfaz79jeUphm6nql6kG-xznv7n7Gw6NE6NYg.JPEG.stella990310/Untitled_Diagram-3.jpg?type=w773)
 underlined text : subcomponent
 
-### Component
+Components:
 - SignUpPage : Page for signing up to our service. Input boxes for username, email, password, password confirmation and submit button exists within the page. It can be linked to LoginPage.
  
 - LoginPage: Page for logging in to our service. Input boxes for email and password and submit button exists. It can be linked to SignupPage.
@@ -81,6 +81,29 @@ underlined text : subcomponent
  
 - SurveyDetail: Page for showing survey response. There are subcomponent named SurveyItem that includes information about survey item’s title and response, and subcomponent named surveyRelated that shows related survey. 
  
+
+Functions:
+- signInHandler: At Login page, sign in. Input: email- string, password- string
+- LoginHandler: ( LoginPage ) Do log in tasks.
+- signUpHandler: ( SignUpPage ) Create new user. After sign up completed, it automatically moves to Login page. 
+ 
+- isLoggedin: At Main, Cart, Upload, SearchResult, SurveyDetail  page, check if the user is logged in. If it is not, it automatically moves to Login page.
+- addSurveyHandler: At Main page, the page moves to Upload Page.
+ 
+- deleteHandler: At Cart page, remove checked survey from cart. Deleted survey should disappear from screen.
+- mlAnalysisHandler: At Cart page, show analysis result about checked survey.
+- downloadHandler: At Cart page, download checked survey. 
+- selectallHandler: At Cart page, select all surveys.
+ 
+- uploadHandler: At Upload page, it helps user to upload csv file. 
+- editHandler: At Upload page, item checkbox is checked or unchecked. 
+- submitHandler: At Upload page, Survey file is submitted and move to Main page only when user checks the admit box.
+ 
+- filterHandler: At SearchResult Page, it manages filter’s checkbox. 
+- searchHandler: At SearchResult Page, show the searched result. 
+ 
+- downloadHandler: At SurveyDetail Page, it downloads the csv file of the survey. 
+
 
 // Flux diagram
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTRfMjU2/MDAxNTcxMDM3NjQ1MjQ0.lqQAL69xlqnX7clxFhlPsdjMK6hzat851HGJFR9Q-lgg.n3gfRAZpGQIZhJf2JJ3XsUZMIoiJD1FwOKRlmjKMYssg.JPEG.stella990310/1111.jpeg?type=w773)
