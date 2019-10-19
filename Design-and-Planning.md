@@ -1,4 +1,4 @@
-# surBing - Design and Planning Document
+# surBing(team11) - Design and Planning Document
 ## Document Revision History
 Rev. 1.0 YYYY-MM-DD - initial version
 
