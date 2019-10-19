@@ -63,7 +63,7 @@ This is controller design. The controller executes the request(above the arrow) 
 
 ## Design Details
 ### Frontend
-![image]()
+![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMTk4/MDAxNTcxNDYwOTEyMTQ3.Phkxcyl_bMh2riDd-eLXW_CCn3PxqWxDqq1mvSEO1sog.HN4C2Qefhfaz79jeUphm6nql6kG-xznv7n7Gw6NE6NYg.JPEG.stella990310/Untitled_Diagram-3.jpg?type=w773)
 underlined text : subcomponent
 
 ### Component
