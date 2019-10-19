@@ -20,42 +20,42 @@ Detailed explanations (with the backend core functions) are provided in later se
 
 ## View
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMTk5/MDAxNTcxNDYwMjExMzQ3.fZlzdLcdWApv8xqkFvLRnc7leW6ddLkjPi0ZrjFSpiYg.JOUTJ0O3I4c15IFNDvED9AgRZ2aL3GOs0-2NolsYJEYg.JPEG.stella990310/191014.jpg?type=w773)
-Log in page(‘/login’)
-log in
-user input: email, password
+1. Log in page(‘/login’)
+- log in
+- user input: email, password
  
-Sign up page(‘/signup’)
-create a new account
-user input: email, username, password, password_confirmation
+2. Sign up page(‘/signup’)
+- create a new account
+- user input: email, username, password, password_confirmation
  
-Main page(‘/main’)
-type search keyword on bar
-user input: keyword
+3. Main page(‘/main’)
+- type search keyword on bar
+- user input: keyword
  
-Search result page(‘/survey?key=word’)
-show the searched survey results
-user can re-search with other keywords.
-can use filter to filter search results by age
-user clicks specific survey block, then goes to survey detail page
-user can add surveys to cart for downloading or analyzing.
-user input: keyword
+4. Search result page(‘/survey?key=word’)
+- show the searched survey results
+- user can re-search with other keywords.
+- can use filter to filter search results by age
+- user clicks specific survey block, then goes to survey detail page
+- user can add surveys to cart for downloading or analyzing.
+- user input: keyword
  
-Survey detail page(‘/survey/:id’)
-show detailed information about the selected survey
-info: items(with brief response), pie-chart, abstract
-user clicks specific item, then show item response detail
+5. Survey detail page(‘/survey/:id’)
+- show detailed information about the selected survey
+- info: items(with brief response), pie-chart, abstract
+- user clicks specific item, then show item response detail
  
-Cart page(‘/cart/:user’)
-ML : ‘/cart/:user/ml’
-show survey list added
-user can download survey results selected
-user can get similarity about selected surveys
-user can delete survey from cart
+6. Cart page(‘/cart/:user’)
+- ML : ‘/cart/:user/ml’
+- show survey list added
+- user can download survey results selected
+- user can get similarity about selected surveys
+- user can delete survey from cart
  
-Upload page(‘/survey/upload’)
-upload csv file about survey results
-can select items what user wants to share
-post a warning message about personal information
+7. Upload page(‘/survey/upload’)
+- upload csv file about survey results
+- can select items what user wants to share
+- post a warning message about personal information
 
 
 // Flux diagram
