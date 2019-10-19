@@ -183,7 +183,35 @@ Intermediate table : As mentioned above, intermediate table maps one model’s p
 - user_survey
 - survey_item
 - cart_cartEntry
-- item_response
+- item_response\
+
+
+Functions\
+We divided the backend functions into three categories : user, survey, cart.\
+User functions
+- add_new_user : Handles signing in new user.
+- log_in : Handles user log in.
+- log_out : Handles user log out.\
+ 
+Survey functions
+- add_new_survey : Add new survey datas to the database when a new survey is published.
+- search_survey : Search surveys by keyword.
+- get_survey : Get survey by id (primary key).
+- delete_survey : Delete survey by id.
+- get_items : Get survey items for given survey id.
+- get_responses : Get survey responses for given item id. \
+ 
+Cart functions
+- get_surveys_on_cart : Get surveys on the cart.
+- add_to_cart : Add survey to cart.
+- delete_from_cart : Delete survey from cart.
+- get_relevant_analysis : Get ML analysis results of relevant survey items.
+this function is discussed in more details in below section (ML Feature).
+
+### ML Feature
+We are planning to use the pre-trained model named SiameseLSTM. This model was introduced at contest in Kaggle, which was about deciding if the two given sentences means the same. To explain briefly about this model, first, we tokenize and apply word embedding to sentence. Then, we decide the distance of two sentence vectors which represents the context-based meaning of the sentence. Finally, we apply the distance to e^-x function. So, the returned value stays between 0 and 1 and upon exponential curve.\
+We can train this model with the dataset provided by Kaggle’s contest. The maximum accuracy turns out to be approximately 0.82, so selecting the boundary to decide the similarity would be important in our service. As we tested several times, the model had an increased judgement based on the boundary of 0.11. We would set the specific figure later.
+
 
 
 
