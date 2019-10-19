@@ -66,7 +66,7 @@ This is controller design. The controller executes the request(above the arrow) 
 ![image]()
 underlined text : subcomponent
 
-* Component
+### Component
 - SignUpPage : Page for signing up to our service. Input boxes for username, email, password, password confirmation and submit button exists within the page. It can be linked to LoginPage.
  
 - LoginPage: Page for logging in to our service. Input boxes for email and password and submit button exists. It can be linked to SignupPage.
