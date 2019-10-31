@@ -1,6 +1,11 @@
 
 ## Demo plan
 `Write short (less than 1 page) mid presentation demo plans`
+### schedule
+- sprint3 : implement focus on frontend
+- sprint4 : implement all features except ML
+- sprint5 : ML feature
+
 ### frontend
 - sign up
 - log in
@@ -11,3 +16,5 @@
 - survey Details
 
 ### backend
+- sign up / log in
+- search results
