@@ -5,7 +5,8 @@ This service is intended for users who want to obtain, compare, or share their s
 
 ## Document Revision History
 `Rev. 1.0 2019-10-05 - initial version`
-`Rev. 2.0 2019-11-13 - revised version`
+`Rev. 2.0 2019-11-13 - revised version after mid demo`
+
 
 ## Customer
 Survey results are required in broad fields from marketing to academic researches in order to analyze the public and society. So anyone who wants to obtain the survey results easily would be our main customer. They would search for a website which provides survey results done by public organizations and that would be our website. The providers would visit our website too, because the survey used for research becomes useless when the research ends.
@@ -72,7 +73,6 @@ Then the user should see "Successfully Registered!"
   then the user should see pop up message \
   Click yes, then the user will be logged out
 
-
 ### `Go to My page`
 * Actors: All site user
 * Precondition: The user has to be registered
@@ -132,85 +132,6 @@ Given that the user filled out some of (can be none/all of) the range value for 
 When the user clicks on the "Apply" Button \
 Then the user should see all the search results matching with the criteria \
 And should not see any search results not matching with the criteria
-
-### `Write comment for the survey`
-* Actors: site user who wants to write the comment for the survey.
-* Precondition: user has to be at some survey’s detail page
-* Trigger: user clicks the submit button
-* Scenario:
-1. User wants to write a comment about the survey.
-2. User writes some comments of the survey.
-3. User presses the submit button.
-* Exceptions & Required Behaviors:
-1. The comment is uploaded without alert.
-* Acceptance Test: \
-On survey detail page, we write some comments on the page. After pressing the submit button, look if the comment is posted.
-
-### `Write comment for the survey`
-* Actors: site user who wants to write the comment for the survey.
-* Precondition: user has to be at some survey’s detail page
-* Trigger: user clicks the submit button
-* Scenario:
-1. User wants to write a comment about the survey.
-2. User writes some comments of the survey.
-3. User presses the submit button.
-* Exceptions & Required Behaviors:
-1. The comment is uploaded without alert.
-* Acceptance Test: \
-On survey detail page, we write some comments on the page. After pressing the submit button, look if the comment is posted.
-
-### `Write comment for the survey`
-* Actors: site user who wants to write the comment for the survey.
-* Precondition: user has to be at some survey’s detail page
-* Trigger: user clicks the submit button
-* Scenario:
-1. User wants to write a comment about the survey.
-2. User writes some comments of the survey.
-3. User presses the submit button.
-* Exceptions & Required Behaviors:
-1. The comment is uploaded without alert.
-* Acceptance Test: \
-On survey detail page, we write some comments on the page. After pressing the submit button, look if the comment is posted.
-
-### `Write comment for the survey`
-* Actors: site user who wants to write the comment for the survey.
-* Precondition: user has to be at some survey’s detail page
-* Trigger: user clicks the submit button
-* Scenario:
-1. User wants to write a comment about the survey.
-2. User writes some comments of the survey.
-3. User presses the submit button.
-* Exceptions & Required Behaviors:
-1. The comment is uploaded without alert.
-* Acceptance Test: \
-On survey detail page, we write some comments on the page. After pressing the submit button, look if the comment is posted.
-
-
-### `Edit comment for the survey`
-* Actors: site user who wants to edit the comment for the survey.
-* Precondition: user has to be at some survey’s detail page
-* Trigger: user clicks the edit button
-* Scenario:
-1. User wants to edit a comment which he wrote.
-2. User presses the edit button and changes the comment.
-3. User presses the submit button.
-* Exceptions & Required Behaviors:
-1. The comment is uploaded without alert.
-* Acceptance Test: \
-On survey detail page, we press the edit button and change the comment on the page. After pressing the submit button, look if the comment is edited.
-
-### `delete comment for the survey`
-* Actors: site user who wants to delete the comment for the survey.
-* Precondition: user has to be at some survey’s detail page
-* Trigger: user clicks the delete button
-* Scenario:
-1. User wants to delete a comment of the survey.
-2. User presses the delete button of the survey.
-3. User presses the yes button if the popup comes up.
-* Exceptions & Required Behaviors:
-1. The comment is deleted with an alert.
-* Acceptance Test: \
-On survey detail page, we press the delete button, and press yes again if the popup shows up. Look if the comment is deleted.
 
 
 ### `Delete survey that the user uploaded`
@@ -311,16 +232,6 @@ On my Page, user writes his organization email address and presses the send emai
 * Acceptance Test: \
 On survey detail page, we can click on the survey download button and check if the download starts.
 
-### `Press the Like`
-* Actors: Site users who went in the 'searchResult' page
-* Precondition: At least one survey should be at survey result page. 
-* Trigger: User clicks the like button.
-* Scenario: User searches for the survey which he wants and clicks the like button on the survey block.
-* Exceptions & Required Behaviors:
- 1. The like-count of the survey block which user pressed like increments.
- 2. If the user clicks button again, it decrements. 
-* Acceptance Test: 
-When the user presses the like button of the survey block at the search result page, the like count shown right next to the button needs to be incremented. If user presses one more time, the count decrements and shows same number as the initial state.
 ## User Interface Requirements
 
 ![Image](https://postfiles.pstatic.net/MjAxOTA5MzBfMTYy/MDAxNTY5ODU1MTI5Mjc2.Mg_XXXffDFUmOKviZrHudC8pS_YT5NirSeJolPxbIpkg.XCXMwo4tt1N6pVFesa8lTjGGoNgDoy6skzF43qWqJiAg.JPEG.stella990310/%EC%9D%B4%EB%A6%84_%EC%97%86%EB%8A%94_%EB%85%B8%ED%8A%B8%EB%B6%81_(1)-8.jpg?type=w773)
