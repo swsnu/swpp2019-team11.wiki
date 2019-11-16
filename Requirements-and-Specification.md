@@ -200,6 +200,20 @@ On search result page, we can click on many survey’s add-to-cart button and fi
 * Acceptance Test: \
 User clicks 'Create Survey' button and writes the survey's informations and questions and presses submit button. It saved in database and will be shown to other users who clicks the participating page. 
 
+### `Response on ongoing survey`
+* Actors: site user who wants to response on other's ongoing survey for download.
+* Precondition: user has to be at participating page.
+* Trigger: user has to click specific ongoing survey.
+* Scenario:
+1. User wants to see others' survey results.(need points)
+2. Ongoing surveys based gender and age appear on the participating list.
+3. User click specific survey.
+4. Response all items of survey.
+5. Clikcing submit button, user can get point.
+* Acceptance test:
+If user responses on survey, the results should be stored in backend.
+The number of responses exceeds a certain number(according to user settings), then that survey is treated ad a completed survey and people can't response on that.
+
 ### `Download Survey Result from Information Tab`
 * Actors: site users who wants to download a single survey result
 * Precondition: user has to be at some survey’s detail page
