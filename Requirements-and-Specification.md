@@ -206,19 +206,16 @@ On search result page, we can click on many survey’s add-to-cart button and fi
   then the user should see surveys deleted
 
 ### `Get authorization to upload the survey`
-* Actors: site user who wants to upload the survey.
-* Precondition: user has to be at the main page.
-* Trigger: user clicks the send email button.
+* Actors: site user who wants to upload the survey he made.
+* Precondition: user has to be at page excepts survey making page or responding page.
+* Trigger: user clicks the 'Make Survey' button in 'utilbar' at upper side of the page.
 * Scenario:
-1. User wants to get authorized to upload a survey.
-2. User writes his verified organization's email address.
-3. User presses the send button.
-4. User clicks the link at his organization's email which we sent surBing.
-* Exceptions & Required Behaviors:
-1. The email is sent with a special link for verification.
-2. The user is authorized to upload a survey if the link is pressed.
+1. User wants to upload survey here and get a survey result from this hompage.
+2. User writes the survey's title, content, questions, and their options.
+3. User inputs survey period and goal personnel. 
+4. User presses the send button.
 * Acceptance Test: \
-On my Page, user writes his organization email address and presses the send email button. If the user presses the email's link, then user immediately gets authorization to upload survey.
+User clicks 'Make Survey' button and writes the survey's informations and questions and presses submit button. It saved in database and will be shown to other users who clicks the participating page. 
 
 ### `Download Survey Result from Information Tab`
 * Actors: site users who wants to download a single survey result
