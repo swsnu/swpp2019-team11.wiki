@@ -86,6 +86,20 @@ Then the user should see "Successfully Registered!"
   When the user clicks on the "My Page" button \
   Then the user should see "My Page" page
 
+### `Watch the ongoing survey's responses`
+* Actors: Site user who has opened a survey
+* Precondition: The user has already opened a survey.
+* Trigger: User enters the myPage
+* Scenario:
+  1. On the fraction of the page, a section of ongoing survey appears.
+  2. The User can see the ongoing survey's brief information, and respondant counts.
+* Exceptions & Required Behaviors:
+  * no expected exceptions
+* Acceptance Test: \
+  The user opens a new survey.
+  The other user writes and submits a response for that survey.
+  The user should see the onGoing survey with one response on myPage.
+
 ### `Return to Home`
 * Actors: Site user that navigated other pages in the site
 * Precondition: The user has to be registered
