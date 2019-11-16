@@ -243,3 +243,4 @@ The number of responses exceeds a certain number(according to user settings), th
 On survey detail page, we can click on the survey download button and check if the download starts.
 
 ## User Interface Requirements
+![image](https://postfiles.pstatic.net/MjAxOTExMTdfOSAg/MDAxNTczOTE4NTEwOTAw.fHlLly_FgnVAfLLoaelHVmG7-8khjB-FR1MXmt1an38g.K-OvvP85GWVDmhxGg8o4tYSurDHqn_B6uaxTS_Ki7iUg.JPEG.stella990310/이름_없는_노트북_(2)-2.jpg?type=w773)
