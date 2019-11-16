@@ -99,23 +99,6 @@ Then the user should see "Successfully Registered!"
  Given the user is at page excluding login/signup page \
  When the user clicks on the Button to home, then the user should see page ‘Home’
 
-### `Upload Survey Results`
-* Actors: Site users who have registered and verified with organization email
-* Precondition: The user has to be registered, verified, and has to be at home page.
-* Trigger: User clicks on survey upload button
-* Scenario:
-  1. At home or search page, there is a survey upload button.
-  2. The user clicks the button and moves to the upload page.
-  3. User continues few steps in order to upload the survey.
-* Exceptions & Required Behaviors:
-  1. If the user clicks on the upload button on the main page, user moves onto the upload page. 
-  2. Firstly the user uploads .cvs file and website automatically analyze the file.
-  3. Secondly the items which seems to include personal data is shown as 'blocked' automatically. User can claim to the admin if the item which doesn't include personal information is blocked.
-  4. Finally user must click on the submit button to check if the survey's title or content includes any personal information.
-  5. The survey is uploaded and user moves to the main page.
-* Acceptance Test: \
-Push the survey upload button and check if the page redirects into upload page. Then upload the .cvs file and check if the items are listed on the page well in a few second. Check if the items containing personal information are blocked. After writing all informations for the survey, look if the submit button claims to fix personal information included input forms(title, content ...etc). Finally check if the page moves onto main page and my survey is successfully uploaded.  
-
 ### `Filter Searched Results`
 * Actors: All site user
 * Precondition: The user has searched for survey
@@ -205,12 +188,12 @@ On search result page, we can click on many survey’s add-to-cart button and fi
   When the user clicks on delete button \
   then the user should see surveys deleted
 
-### `Get authorization to upload the survey`
+### `Making Survey`
 * Actors: site user who wants to upload the survey he made.
 * Precondition: user has to be at page excepts survey making page or responding page.
 * Trigger: user clicks the 'Make Survey' button in 'utilbar' at upper side of the page.
 * Scenario:
-1. User wants to upload survey here and get a survey result from this hompage.
+1. User wants to upload survey here and get a survey result from this homepage.
 2. User writes the survey's title, content, questions, and their options.
 3. User inputs survey period and goal personnel. 
 4. User presses the send button.
