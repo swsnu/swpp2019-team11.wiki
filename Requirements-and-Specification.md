@@ -148,16 +148,18 @@ After the user pressing the edit button, user moves to the edit page. User edits
 
 ### `See Survey Information Tab`
 * Actors: Site users who wants to see survey details and items
-* Precondition: The user has to be at searched survey list page
+* Precondition: The user has to be at searched survey list page & user has points
 * Trigger: User clicks the survey block
 * Scenario:
   1. The user moves to the information tab about clicking survey
+  2. User points are deducted
   2. Show the each of item results and details about the survey
 * Exceptions & Required Behaviors:
   * No Exceptions
 * Acceptance Test: \
 When the user clicks on the survey block \
-then the user should see information tab consisting of details and items
+then the user should see information tab consisting of details and items \
+If user has no point, user can't see detail information(some items blinded)
 
 ### `Add Survey to Cart`
 * Actors: site users who wants to add surveys to cart
@@ -210,8 +212,8 @@ User clicks 'Create Survey' button and writes the survey's informations and ques
 3. User click specific survey.
 4. Response all items of survey.
 5. Clikcing submit button, user can get point.
-* Acceptance test:
-If user responses on survey, the results should be stored in backend.
+* Acceptance test: \
+If user responses on survey, the results should be stored in backend. \
 The number of responses exceeds a certain number(according to user settings), then that survey is treated ad a completed survey and people can't response on that.
 
 ### `Download Survey Result from Information Tab`
