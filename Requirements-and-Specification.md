@@ -188,17 +188,17 @@ On search result page, we can click on many survey’s add-to-cart button and fi
   When the user clicks on delete button \
   then the user should see surveys deleted
 
-### `Making Survey`
+### `Create New Survey`
 * Actors: site user who wants to upload the survey he made.
 * Precondition: user has to be at page excepts survey making page or responding page.
-* Trigger: user clicks the 'Make Survey' button in 'utilbar' at upper side of the page.
+* Trigger: user clicks the 'Create Survey' button in 'utilbar' at upper side of the page.
 * Scenario:
 1. User wants to upload survey here and get a survey result from this homepage.
 2. User writes the survey's title, content, questions, and their options.
 3. User inputs survey period and goal personnel. 
 4. User presses the send button.
 * Acceptance Test: \
-User clicks 'Make Survey' button and writes the survey's informations and questions and presses submit button. It saved in database and will be shown to other users who clicks the participating page. 
+User clicks 'Create Survey' button and writes the survey's informations and questions and presses submit button. It saved in database and will be shown to other users who clicks the participating page. 
 
 ### `Download Survey Result from Information Tab`
 * Actors: site users who wants to download a single survey result
