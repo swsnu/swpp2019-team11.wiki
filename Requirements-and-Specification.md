@@ -1,7 +1,7 @@
 # SurBing(Team11) - Sprint1
 
 ## Project Abstract
-This service is intended for users who want to obtain, compare, or share their survey results. SurveyMonkey and KOSIS are similar to our service, but we are different in that SurveyMonkey only helps users to conduct the survey. Also we are a private institution, so unlike KOSIS, we can get a narrower and more detailed answer. How to use (service) is as follows: first you should go through the login screen to use the page. You will then be able to search for the survey you want to find on the main screen, and you can click on the survey to view the details. You can go to the shopping cart page to download it, and you can also check the similarities between the survey items. You must upload the csv file of the survey to post the survey. If personal information is included, warning will be shown.
+This service is intended for users who want to obtain, compare, or share their survey results. There are some existing services similar to ours, but they do not serve integrated service for both making survey and sharing survey results. \ SurBing is designed to make/deploy survey&view survey results. Thus, it is possible to satisfy both those who want to do survey and those who want to see the survey results. \ If users want to see the survey results, users need a point. For getting point, users should respond to ongoing surveys. This point system encourages more survey participations by the users. \ When we look for survey data, we often want to search for similar surveys too. SurBing calculates text similarity among all surveys using machine learning and recommends context -based similar surveys to users.
 
 ## Document Revision History
 `Rev. 1.0 2019-10-05 - initial version` \
