@@ -1,7 +1,7 @@
 # SurBing(Team11) - Sprint1
 
 ## Project Abstract
-This service is intended for users who want to obtain, compare, or share their survey results. There are some existing services similar to ours, but they do not serve integrated service for both making survey and sharing survey results. \ SurBing is designed to make/deploy survey&view survey results. Thus, it is possible to satisfy both those who want to do survey and those who want to see the survey results. \ 
+This service is intended for users who want to obtain, compare, or share their survey results. There are some existing services similar to ours, but they do not serve integrated service for both making survey and sharing survey results. \ SurBing is designed to make/deploy survey&view survey results. Thus, it is possible to satisfy both those who want to do survey and those who want to see the survey results. <br />
 If users want to see the survey results, users need a point. For getting point, users should respond to ongoing surveys. This point system encourages more survey participations by the users. \ 
 When we look for survey data, we often want to search for similar surveys too. SurBing calculates text similarity among all surveys using machine learning and recommends context -based similar surveys to users.
 
