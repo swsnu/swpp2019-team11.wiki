@@ -1,4 +1,4 @@
-# surBing(team11) - Design and Planning(Sprint2)
+# surBing(team11) - Design and Planning
 `Rev. 1.0 2019-10-19 - initial version`
 ## Member
 장민석, 조민정, 김동현, 고지형
