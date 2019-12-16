@@ -4,8 +4,8 @@
 This service is intended for users who want to obtain, compare, or share their survey results. SurveyMonkey and KOSIS are similar to our service, but we are different in that SurveyMonkey only helps users to conduct the survey. Also we are a private institution, so unlike KOSIS, we can get a narrower and more detailed answer. How to use (service) is as follows: first you should go through the login screen to use the page. You will then be able to search for the survey you want to find on the main screen, and you can click on the survey to view the details. You can go to the shopping cart page to download it, and you can also check the similarities between the survey items. You must upload the csv file of the survey to post the survey. If personal information is included, warning will be shown.
 
 ## Document Revision History
-`Rev. 1.0 2019-10-05 - initial version`
-`Rev. 2.0 2019-11-13 - revised version after mid demo`
+`Rev. 1.0 2019-10-05 - initial version` \
+`Rev. 2.0 2019-11-13 - revised version after mid demo` \
 `Rev. 2.1 2019-12-16 - revised version after poster session`
 
 
