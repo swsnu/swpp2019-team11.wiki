@@ -46,7 +46,7 @@ Then the user should see "Successfully Logged In!"
 * Trigger: User is at the login/signup page
 * Scenario:
   1. The page displays a form with four fields "E-mail", "ID", "Password" and "Password Confirmation". Below the form, there is "Sign up" button
-  2. The User fills out the four fields with his/her E-mail, ID and preferred password
+  2. The User fills out the six fields with his/her E-mail, ID, preferred password, age and gender.
 * Exceptions & Required Behaviors:
   1. The user does not fill out all fields to Sign up
      * Pop up an alert "Please fill in the missing fields."
@@ -89,16 +89,17 @@ Then the user should see "Successfully Registered!"
 ### `Watch the ongoing survey's responses`
 * Actors: Site user who has opened a survey
 * Precondition: The user has already opened a survey.
-* Trigger: User enters the myPage
+* Trigger: User enters the mypage
 * Scenario:
   1. On the fraction of the page, a section of ongoing survey appears.
   2. The User can see the ongoing survey's brief information, and respondant counts.
+  3. If user clicks particular survey tab, go to detail page of that ongoing survey.
 * Exceptions & Required Behaviors:
   * no expected exceptions
 * Acceptance Test: \
   The user opens a new survey.
   The other user writes and submits a response for that survey.
-  The user should see the onGoing survey with one response on myPage.
+  The user should see the ongoing survey with one response on mypage.
 
 ### `Return to Home`
 * Actors: Site user that navigated other pages in the site
@@ -132,33 +133,19 @@ And should not see any search results not matching with the criteria
 
 
 ### `Delete survey that the user uploaded`
-* Actors: site users who wants to delete the survey he uploaded.
-* Precondition: user has to be at his myPage.
-* Trigger: user clicks delete button of the survey.
+* Actors: site users who wants to delete ongoing survey he uploaded.
+* Precondition: user has to be at his mypage.
+* Trigger: user clicks delete button of ongoing survey.
 * Scenario:
-1. User wants to delete a single survey.
-2. User clicks on the delete button
+1. User wants to delete a single ongoing survey.
+2. User clicks on the delete button.
 * Exceptions & Required Behaviors:
 1. user presses the delete button.
 2. The popup comes out asking if you are going to delete this survey.
 3. If the user clicks yes, the survey must be deleted at the database.
+4. user can't delete opened survey.
 * Acceptance Test: \
 On myPage, we can click on the delete button and check if the survey is deleted when pressing yes, and not deleted when pressing no.
-
-### `Edit survey that the user uploaded`
-* Actors: site users who wants to edit the survey he uploaded.
-* Precondition: user has to be at his myPage.
-* Trigger: user clicks the edit button of the survey
-* Scenario:
-1. User wants to edit a single survey.
-2. User clicks on the edit button.
-3. User edits the survey.
-* Exceptions & Required Behaviors:
-1. The user presses the edit button.
-2. The user moves to the edit page, and edits the title, survey informations.
-3. The user presses submit button, and the survey is saved. 
-* Acceptance Test: \
-After the user pressing the edit button, user moves to the edit page. User edits the survey and check if all input forms work again without error. Press submit button and look if the survey is saved with changed information.
 
 ### `See Survey Information Tab`
 * Actors: Site users who wants to see survey details and items
@@ -167,7 +154,7 @@ After the user pressing the edit button, user moves to the edit page. User edits
 * Scenario:
   1. The user moves to the information tab about clicking survey
   2. User points are deducted
-  2. Show the each of item results and details about the survey
+  2. Show the each of item results and details about the survey(subjective -> responses, selection -> numbers of responses, block chart, pie chart)
 * Exceptions & Required Behaviors:
   * No Exceptions
 * Acceptance Test: \
@@ -211,7 +198,8 @@ On search result page, we can click on many survey’s add-to-cart button and fi
 * Scenario:
 1. User wants to upload survey here and get a survey result from this homepage.
 2. User writes the survey's title, content, questions, and their options.
-3. User inputs survey period and goal personnel. 
+3. User inputs survey period, open date and goal personnel.
+4. User inputs survey items(subjective, radio, multi-selections).
 4. User presses the send button.
 * Acceptance Test: \
 User clicks 'Create Survey' button and writes the survey's informations and questions and presses submit button. It saved in database and will be shown to other users who clicks the participating page. 
