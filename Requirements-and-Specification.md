@@ -1,4 +1,4 @@
-# SurBing(Team11) - Sprint1
+# SurBing(Team11)
 
 ## Project Abstract
 This service is intended for users who want to obtain, compare, or share their survey results. There are some existing services similar to ours, but they do not serve integrated service for both making survey and sharing survey results. <br />
