@@ -13,17 +13,16 @@ When we look for survey data, we often want to search for similar surveys too. S
 
 
 ## Customer
-Survey results are required in broad fields from marketing to academic researches in order to analyze the public and society. So anyone who wants to obtain the survey results easily would be our main customer. They would search for a website which provides survey results done by public organizations and that would be our website. The providers would visit our website too, because the survey used for research becomes useless when the research ends.
-
+Survey results are required in broad fields from marketing to academic researches in order to analyze the public and society. So anyone who wants to obtain the survey results easily would be our main customer. If they can't get survey results which they want, they can do survey in this service. This service is targeting both those who want to do survey and those who want to see the survey results.
 
 ## Competitive Landscape
 ### `Survey Monkey`
 
-* Survey monkey is a site where users can create survey sheets conveniently because this site has many types of items and users can modify design according to their preference. On the other hand, SurBing can collect existing survey results and provide them to those who want to conduct the same survey. Our site is specialized in the function of searching system and selecting and displaying survey items which has similar contents.
+* Survey monkey is a site where users can create survey sheets conveniently because this site has many types of items and users can modify design according to their preference. On the other hand, not only can users make a survey, but surBing can also collect opened survey results and provide them to those who want to conduct the same survey. Our site is specialized in the function of searching system and selecting and displaying survey items which has similar contents.
 
 ### `KOSIS`
 
-* KOSIS has a wide range of public survey, such as census and occupational surveys. In contrast, SurBing targets private survey. In other words, users can gather survey results about a narrow range of subjects, such as surveys for college students for assignments. Using Surbing, if there are existing survey results on the same topic, users can get them without redoing the survey.
+* KOSIS has a wide range of public survey, such as census and occupational surveys. In contrast, SurBing can do survey about various topic and collect the results. In other words, users can gather survey results about a narrow range of subjects, such as surveys for needs of university students in 2019s. Using Surbing, if there are existing survey results on the same topic, users can get them without redoing the survey.
 
 ## User Stories
 
