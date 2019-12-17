@@ -64,7 +64,7 @@ Detailed explanations (with the backend core functions) are provided in later se
 - post a warning message about personal information
 
 ## Controller
-![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMTMz/MDAxNTcxNDYwNDM1Nzkx.rQCSTgs2yG6oLuKz_c_4zqZcioXoDb7I4EFC5cfcBSsg.lgZCGv78DGq5ir0A0Bhwttw15j1zf0MOVcouJnBfk_4g.PNG.stella990310/스크린샷_2019-10-19_오후_1.46.28.png?type=w773)
+![image](https://postfiles.pstatic.net/MjAxOTEyMTdfNTUg/MDAxNTc2NTc2MDY4Nzg5.qE2lKaFiFcPaitOb3uC5TnfB2dXjFhbyB696LVTmIOwg.06an-r2FSflNjzzjgZYCAN5K8z6e4tBAuYFb6_XX-AEg.JPEG.stella990310/Controller.jpg?type=w773)
 This is controller design. The controller executes the request(above the arrow) from the view part and passes the result to the model part.
 
 ## Design Details
