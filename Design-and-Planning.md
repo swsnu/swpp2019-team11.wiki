@@ -8,7 +8,7 @@
 ## System Architecture
 
 ### Overview
-![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMTk2/MDAxNTcxNDU5ODM3MDgz.l3FQvbZZLNtUZr_oEUbGjNPQRAWBjYP6SiNmiXLapE8g.cct7djVVvyCcyQ98FQ_5sWpSfYhAoCA7Rcl3480d7tsg.PNG.stella990310/스크린샷_2019-10-19_오후_1.36.03.png?type=w773)
+![image](https://postfiles.pstatic.net/MjAxOTEyMTdfMTM0/MDAxNTc2NTc2MDY4Nzkw.Eoh777ajxzbkZNKWpS6Lk31Rt3O4sIaiFDvh3EXzwNUg.qpQaSheAwrRlXAKgZZb-QmtjzIMtfzW1Xqc-0_4yG1Eg.JPEG.stella990310/Overview.jpg?type=w773)
 The overall architecture is based on MVC(Model-View-Controller) pattern.
 React & Redux app has a role of View part.
 Django app has a role of Model part.
