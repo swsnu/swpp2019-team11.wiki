@@ -14,7 +14,8 @@ View and Model communicates through the controller with HTTP protocol. Axios wil
 Each components of the system are discussed in detail in the below sections.
 
 ## E-R Diagram
-![](https://imgur.com/a/X1UzOhX)
+
+![image](https://imgur.com/a/X1UzOhX)
 Here is the E-R diagram of the backend model in this service.
 For any one-to-many relationship, there are intermediate tables which maps primary key of one model to primary key of another model.
 In every model, the entities are listed by rows. For all models, the id entity is the primary key.
