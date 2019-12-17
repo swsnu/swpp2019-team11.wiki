@@ -1,5 +1,6 @@
 # surBing(team11) - Design and Planning
-`Rev. 1.0 2019-10-19 - initial version`
+`Rev. 1.0 2019-10-19 - initial version` <br />
+`Rev. 2.0 2019-12-27 - editted version`
 ## Member
 장민석, 조민정, 김동현, 고지형
 
