@@ -136,15 +136,6 @@ Subcomponents- Functions:
 - uploadHandler: At UploadFile subcomponent, if user clicks upload button, the file is uploaded and user goes to next step of uploading. 
 - submitHandler: At Submit subcomponent, if user clicks the submit button, informations and items of the survey are uploaded. 
 
-### Reducers
-![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMzAg/MDAxNTcxNDYxMjc3NjYz.U6nAtg6N9ud65JClaYqTY70weci_1mxeYjYIp0iAfVYg.kHqVZujRfaHkmJbkCemzY0p48q48wa9BQMQHV0Tb-eEg.PNG.stella990310/스크린샷_2019-10-19_오후_2.00.36.png?type=w773)
-- UserReducer: Used to handle and carrry current user’s basic information. This data will be used in authorizing page access.
- 
-- SurveyReducer: It contains a single survey’s information. “item_list” consists of items which is described by pointer arrow. And response_list of an item consists of responses which is also pointed by arrow.
- 
-- SurveyListReducer: It contains survey list. A single survey of the list looks same as SurveyReducer’s state.
- 
-- CartReducer: It contains data about the current user’s cart. So it contains list of surveys and ml-analyzed results. 
 
 ### API
 Frontend and Backend communicate through HTTP protocol, using the RESTful API. The total description about the API is provided below.
