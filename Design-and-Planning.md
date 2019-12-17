@@ -89,51 +89,53 @@ Components:
  
 - MainPage: Main page of our website. It has a search Bar, search button, and a button linked to the upload page.
  
-- UploadPage: Page for uploading new survey results. First, UploadFile component is rendered. And if user uploads the .csv file, EditItem component is rendered right under. If the user checks all the items which does not include any personal information and pushes the submit button, Submit component is lastly rendered.
+- MakingPage: Page for making survey form.
  
 - SearchResult: Page for showing searched results. Search Bar component and Filter component are needed. Search Bar is same component as used in Main Page. Each SearchSurvey components from search results show survey title and piechart through SurveyBlock component. Filter component is rendered to the left side and provides users the additional keyword searching and age filtering.
  
-- CartPage: Page for user’s own cart. Buttons and surveys are rendered. There is subcomponent named CartSurvey. In CartSurvey, information of the survey is rendered and users can check the checkbox to analyze, delete or download. If the mlAnalysis button is clicked, server analyzes the result and react will render the results on the left part of the page. 
+- myPage: Page for user’s own informations and surveys.
  
 - SurveyDetail: Page for showing survey response. There are subcomponent named SurveyItem that includes information about survey item’s title and response, and subcomponent named surveyRelated that shows related survey. 
  
 
 Functions:
-- signInHandler: At Login page, sign in. Input: email- string, password- string
 - LoginHandler: ( LoginPage ) Do log in tasks.
 - signUpHandler: ( SignUpPage ) Create new user. After sign up completed, it automatically moves to Login page. 
  
 - isLoggedin: At Main, Cart, Upload, SearchResult, SurveyDetail  page, check if the user is logged in. If it is not, it automatically moves to Login page.
 - addSurveyHandler: At Main page, the page moves to Upload Page.
  
-- deleteHandler: At Cart page, remove checked survey from cart. Deleted survey should disappear from screen.
-- mlAnalysisHandler: At Cart page, show analysis result about checked survey.
-- downloadHandler: At Cart page, download checked survey. 
-- selectallHandler: At Cart page, select all surveys.
+- downloadHandler: At Cart page, download checked survey.
  
-- uploadHandler: At Upload page, it helps user to upload csv file. 
-- editHandler: At Upload page, item checkbox is checked or unchecked. 
-- submitHandler: At Upload page, Survey file is submitted and move to Main page only when user checks the admit box.
+- submitHandler: At Making page, Survey form is submitted and move to Main page.
  
 - filterHandler: At SearchResult Page, it manages filter’s checkbox. 
-- searchHandler: At SearchResult Page, show the searched result. 
+- getCart: At Mypage, it gives user’s cart list.
+- getSurveyOngoing: At Mypage, it gives user’s ongoing survey list.
+- getUserInfo: At Mypage, it gives username and point.
+- getParticipated: At Mypage, it gives user’s participated survey list.
+- getSurveyAll: At Mypage, it gives user’s completed survey list.
+
  
 - downloadHandler: At SurveyDetail Page, it downloads the csv file of the survey. 
 
 
 Subcomponents: 
-- ProfileButton: This dropdwon button, also subcomponent is in Pages except for Login and Sign up. It has two buttons- My Cart and Log out. 
-- MLResult: It shows the result of ml analysis- Title of the Item and number from analysis. 
-- ItemResponse: It is subcomonent of SurveyItem of SurveyDetail page. It is table that shows Item question and its responses. 
-- SurveyItem: It is subcomponent of SurveyDetail page. There is dropdown and ItemResponse subcomponent, which contains Item question and responses.
-- UploadFile: It is one of subcomponents used in Upload page. It is shown initially after Upload page is loaded. Also it is module for uploading file.
+- CartSurvey: At Cart page, cart items are shown through this subcomponent. In this component, there is SurveyBlock subcomponent and surveybox and checkbox.
+- SearchSurvey: At SurveyResult page, search results are shown in turn through this subcomponent. In this component, there is SurveyBlock subcomponent and moveCart button.
+- SurveyBlock: It is widely used subcomponent which is in SearchSurvey and CartSurvey subcomponent. There is title and chart expression of the survey and button that moves to SurveyDetail page if user clicks.
 - Edititem: It is one of subcomponents used in Upload page. It is shown after user clicks the upload button. There is itemCheckBox which user can select by clicking whether to upload correspond item or not.
-- Submit: It is one of subcomponents used in Upload page. There is text of warning for user who uploads survey and checkbox to admit the warning and submit button. 
-- SurveyBlock: It is widely used subcomponent which is in SearchSurvey and CartSurvey subcomponent. There is title and chart expression of the survey and button that moves to SurveyDetail page if user clicks. 
-- SearchSurvey: At SurveyResult page, search results are shown in turn through this subcomponent. In this component, there is SurveyBlock subcomponent and moveCart button. 
-- CartSurvey: At Cart page, cart items are shown through this subcomponent. In this component, there is SurveyBlock subcomponent and surveybox and checkbox. 
-- SearchBar: It is subcomponent used in searching. There is space for input keyword and search button to get search result. 
+- TableForm: It is used for mypage.
+- SurveyItem: It is subcomponent of SurveyDetail page. There is dropdown and ItemResponse subcomponent, which contains Item question and responses
+- ItemResponse: It is subcomonent of SurveyItem of SurveyDetail page. It is table that shows Item question and its responses
+- ML: It shows the result of ml analysis- Title of the Item and number from analysis
+- ProfileButton: This dropdwon button, also subcomponent is in Pages except for Login and Sign up. It has two buttons- My Cart and Log out
+- TopBar: This is a bar which always allows users to move to other pages.
+- Graph: It shows the detail results of survey by chart. It converts the data for chart and shows it by piec-hart and block-chart.
+- SearchBar: It is subcomponent used in searching. There is space for input keyword and search button to get search result.
 - Filter: It is used in SearchResult page. There is button to get filtered result and checkbox for filter respondents’ age, and space for input other keyword.
+- ResponsingOption: It is used in ResponsePage.
+- ResponsingItem: It is used in ResponsePage.
 
 Subcomponents- Functions:
 - moveCartHandler: At SearchSurvey subcomponent, if user clicks the moveCart button, relevent survey is added to user’s cart list.
@@ -143,8 +145,8 @@ Subcomponents- Functions:
 - logoutHandler: At ProfileButton subcomponent, user log out. 
 - searchHandler: At SearchBar subcomponent, if user clicks search button, it redirects to SearchResult page and searched result is shown.
 - clickListener: At Filter subcomponent, if user clicks filter button, filtered results are uploaded in page. 
-- uploadHandler: At UploadFile subcomponent, if user clicks upload button, the file is uploaded and user goes to next step of uploading. 
-- submitHandler: At Submit subcomponent, if user clicks the submit button, informations and items of the survey are uploaded. 
+- radioHandler: At ResponsingOption subcomponent. 
+- write_back_response: At Re ResponsingItem subcomponent.
 
 
 ### API
