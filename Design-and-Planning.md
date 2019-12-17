@@ -8,7 +8,7 @@
 ## System Architecture
 
 ### Overview
-![image](https://postfiles.pstatic.net/MjAxOTEyMTdfMTM0/MDAxNTc2NTc2MDY4Nzkw.Eoh777ajxzbkZNKWpS6Lk31Rt3O4sIaiFDvh3EXzwNUg.qpQaSheAwrRlXAKgZZb-QmtjzIMtfzW1Xqc-0_4yG1Eg.JPEG.stella990310/Overview.jpg?type=w773)
+![image](https://postfiles.pstatic.net/MjAxOTEyMTdfMTM0/MDAxNTc2NTc2MDY4Nzkw.Eoh777ajxzbkZNKWpS6Lk31Rt3O4sIaiFDvh3EXzwNUg.qpQaSheAwrRlXAKgZZb-QmtjzIMtfzW1Xqc-0_4yG1Eg.JPEG.stella990310/Overview.jpg?type=w773)<br />
 The overall architecture is based on MVC(Model-View-Controller) pattern.
 React & Redux app has a role of View part.
 Django app has a role of Model part.
@@ -28,43 +28,53 @@ Detailed explanations (with the backend core functions) are provided in later se
 ![image](https://user-images.githubusercontent.com/43848141/70973233-9c991100-20e8-11ea-81b4-82ee478961e6.jpg)
 1. Log in page(‘/login’)
 - log in
-- user input: email, password
+- user input: username, password
  
 2. Sign up page(‘/signup’)
 - create a new account
-- user input: email, username, password, password_confirmation
- 
+- user input: email, username, password, password_confirmation, age, gender
+
 3. Main page(‘/main’)
 - type search keyword on bar
+- user clicks ‘Add New Survey’ button, then goes to make page
+- user clicks ‘Participate On Surveys’ button, then goes to participate page
 - user input: keyword
- 
-4. Search result page(‘/survey?key=word’)
+
+4. Make page('/making')
+- user can make survey form
+- user input : title, content, open date, due date, target age, target gender, respondant number, items(title, type, options)
+
+5. Participate page(‘/participate’)
+- user clicks specific ongoing survey, then goes to responsing page about that survey
+- user can see ongoing survey list which can participate
+
+6. Responsing page(‘/responsing’)
+- user can response on survey.
+- user clicks ‘submit’ button, then goes to participate page
+
+7. Search result page(‘/search’)
 - show the searched survey results
-- user can re-search with other keywords.
+- user can re-search with other keywords
 - can use filter to filter search results by age
 - user clicks specific survey block, then goes to survey detail page
-- user can add surveys to cart for downloading or analyzing.
+- user can add surveys to cart for downloading or analyzing
 - user input: keyword
  
-5. Survey detail page(‘/survey/:id’)
+8. Survey detail page(‘/survey/:id’)
 - show detailed information about the selected survey
-- info: items(with brief response), pie-chart, abstract
+- info: items(with brief response), chart, abstract, related survey(2)
 - user clicks specific item, then show item response detail
- 
-6. Cart page(‘/cart/:user’)
-- ML : ‘/cart/:user/ml’
-- show survey list added
-- user can download survey results selected
-- user can get similarity about selected surveys
-- user can delete survey from cart
- 
-7. Upload page(‘/survey/upload’)
-- upload csv file about survey results
-- can select items what user wants to share
-- post a warning message about personal information
+- user can download survey
+
+9. my page(‘/mypage’)
+- composed of my surveys, participated surveys, my cart
+- my surveys : user can see ongoing surveys and opened surveys
+- participated surveys : user can see participated surveys
+- my cart : user can see my cart list
+- if there’s no survey, user can see ‘go to OO’ button
 
 ## Controller
-![image](https://postfiles.pstatic.net/MjAxOTEyMTdfNTUg/MDAxNTc2NTc2MDY4Nzg5.qE2lKaFiFcPaitOb3uC5TnfB2dXjFhbyB696LVTmIOwg.06an-r2FSflNjzzjgZYCAN5K8z6e4tBAuYFb6_XX-AEg.JPEG.stella990310/Controller.jpg?type=w773)
+![image](https://postfiles.pstatic.net/MjAxOTEyMTdfNTUg/MDAxNTc2NTc2MDY4Nzg5.qE2lKaFiFcPaitOb3uC5TnfB2dXjFhbyB696LVTmIOwg.06an-r2FSflNjzzjgZYCAN5K8z6e4tBAuYFb6_XX-AEg.JPEG.stella990310/Controller.jpg?type=w773)<br />
 This is controller design. The controller executes the request(above the arrow) from the view part and passes the result to the model part.
 
 ## Design Details
