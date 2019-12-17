@@ -15,7 +15,7 @@ Each components of the system are discussed in detail in the below sections.
 
 ## E-R Diagram
 
-![image](https://imgur.com/a/X1UzOhX)
+![image](https://user-images.githubusercontent.com/46769685/70973156-6fe4f980-20e8-11ea-873e-264d9f2a4ad8.png)
 Here is the E-R diagram of the backend model in this service.
 For any one-to-many relationship, there are intermediate tables which maps primary key of one model to primary key of another model.
 In every model, the entities are listed by rows. For all models, the id entity is the primary key.
