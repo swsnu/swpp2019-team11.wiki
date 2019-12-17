@@ -23,7 +23,7 @@ The cart model has only the primary key, but is separated from the user since we
 Detailed explanations (with the backend core functions) are provided in later section.
 
 ## View
-![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMTk5/MDAxNTcxNDYwMjExMzQ3.fZlzdLcdWApv8xqkFvLRnc7leW6ddLkjPi0ZrjFSpiYg.JOUTJ0O3I4c15IFNDvED9AgRZ2aL3GOs0-2NolsYJEYg.JPEG.stella990310/191014.jpg?type=w773)
+![image](https://user-images.githubusercontent.com/43848141/70973233-9c991100-20e8-11ea-81b4-82ee478961e6.jpg)
 1. Log in page(‘/login’)
 - log in
 - user input: email, password
