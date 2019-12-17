@@ -139,7 +139,7 @@ Subcomponents- Functions:
 
 ### API
 Frontend and Backend communicate through HTTP protocol, using the RESTful API. The total description about the API is provided below.
-![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMjU4/MDAxNTcxNDYxMzgwMTYw.8veUbt74Zrh-bjMwtkH9mhRrEg1Vs9YmN7g-BJv0NFsg.h0W0FJOQftqoUFLw5ReJPddesBzFuR_5lsl6oM2ZX8og.PNG.stella990310/스크린샷_2019-10-19_오후_2.02.31.png?type=w773)
+![image](https://postfiles.pstatic.net/MjAxOTEyMTdfMTU1/MDAxNTc2NTg3ODY3MTM1.xKLzYmmx2N8u17-bCBRoxLF21EKAvuDZ0LquQBnvrY4g.p1jORBIFmkCrcspGF-gXZ-3Sps3f_ppSOXbEpt9XXm0g.PNG.stella990310/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2019-12-17_%EC%98%A4%ED%9B%84_10.04.00.png?type=w773)
 
 ### Backend
 ![image](https://postfiles.pstatic.net/MjAxOTEwMTlfMTE3/MDAxNTcxNDYxNDYyNDUx.gsRFq_oPqndOpr0k3N5lX0DUnIU89Zr-O_mPkNlx0aUg.NQNyy2aSBN2cN1LF9ERw3NPgNStZyJuH3h09zTtuoMEg.PNG.stella990310/스크린샷_2019-10-19_오후_2.03.50.png?type=w773)
