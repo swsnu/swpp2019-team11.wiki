@@ -212,12 +212,7 @@ Cart functions
 this function is discussed in more details in below section (ML Feature).
 
 ### ML Feature
-We are planning to use the pre-trained model named SiameseLSTM. This model was introduced at contest in Kaggle, which was about deciding if the two given sentences means the same. To explain briefly about this model, first, we tokenize and apply word embedding to sentence. Then, we decide the distance of two sentence vectors which represents the context-based meaning of the sentence. Finally, we apply the distance to e^-x function. So, the returned value stays between 0 and 1 and upon exponential curve. 
-We can train this model with the dataset provided by Kaggle’s contest. The maximum accuracy turns out to be approximately 0.82, so selecting the boundary to decide the similarity would be important in our service. As we tested several times, the model had an increased judgement based on the boundary of 0.11. We would set the specific figure later.
-
-
-
-
+We have used Twinwords text similarity API to calculate the similarity of two surveys. When we send the two survey's title packed as json to the api, it returns the similarity as a number between 0 and 1. We can now traverse the survey database, and store the top 2 surveys which is most similar for every surveys on the opened db. This method will reduce the amount of space required than storing all similarities among them.
 
 
 ## Implementation Plan
