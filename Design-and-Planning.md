@@ -79,7 +79,7 @@ This is controller design. The controller executes the request(above the arrow) 
 
 ## Design Details
 ### Frontend
-![image](https://user-images.githubusercontent.com/46769685/70999288-7ab98180-211c-11ea-9661-a1c78b0b1903.png)
+![image](https://user-images.githubusercontent.com/46769685/71001469-b2c2c380-2120-11ea-8bb5-bcc6290862c4.png)
 underlined text : subcomponent
 
 Components:
